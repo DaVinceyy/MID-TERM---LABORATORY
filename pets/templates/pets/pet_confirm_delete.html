@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Delete Pet</title></head>
+<body class="p-4">
+<h1>Confirm Delete</h1>
+<p>Are you sure you want to delete "{{ object }}"?</p>
+<form method="post">{% csrf_token %}
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a href="{% url 'pet_list' %}" class="btn btn-secondary">Cancel</a>
+</form>
+</body>
+</html>

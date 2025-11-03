@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>Pet Detail</title></head>
+<body class="p-4">
+<h1>{{ object.name }}</h1>
+<p><strong>Breed:</strong> {{ object.breed }}</p>
+<p><strong>Age:</strong> {{ object.age }}</p>
+<p><strong>Owner:</strong> {{ object.owner }}</p>
+<a href="{% url 'pet_list' %}">Back to List</a>
+</body>
+</html>
